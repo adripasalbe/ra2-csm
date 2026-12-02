@@ -8,7 +8,11 @@
     },
     "elements": {
       "link": {
-        "color": { "text": "#1B6B8A" }
+        "color": { "text": "#065A82" },
+        ":hover": { "color": { "text": "#1C7293" } }
+      },
+      "heading": {
+        "color": { "text": "#21295C" }
       }
     }
   }
